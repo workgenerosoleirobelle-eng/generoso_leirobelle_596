@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:modelhandling/screen/chat_screen.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
-import 'package:modelhandling/screen/login_screen.dart';
 void main() async{
   WidgetsFlutterBinding.ensureInitialized();
   await Supabase.initialize(
@@ -21,7 +21,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const LoginPage(),
+      home: const ChatPage(username: 'Lei'),
       debugShowCheckedModeBanner: false,
     );
   }
