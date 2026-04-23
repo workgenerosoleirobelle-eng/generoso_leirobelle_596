@@ -19,17 +19,12 @@ class Message {
     // Hint: Return Message(id: map['id'], username: map['username'],
     //       message: map['message'], createdAt: map['created_at'] != null
     //       ? DateTime.parse(map['created_at']) : null). 
-    if (map['id'] == null || map['username'] == null || map['message'] == null) {
-      throw UnimplementedError('task 4: implement fromMap');
-    }
-    else {
       return Message(
         id: map['id'],
         username: map['username'],
         message: map['message'],
         createdAt: map['created_at'] != null ? DateTime.parse(map['created_at']) : null,
-      );
-    }   
+      );   
   }
 
   Map<String, dynamic> toMap() {

@@ -24,9 +24,10 @@ class _ChatPageState extends State<ChatPage> {
     //              when this page first opens.
     // Hint: Use controller.loadMessages() to fetch existing messages and
     //       controller.subscribeToMessages() to start the real-time listener.
+    super.initState();
     controller.loadMessages();
     controller.subscribeToMessages();
-    super.initState();
+   
   }
 
   @override
